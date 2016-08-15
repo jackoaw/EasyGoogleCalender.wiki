@@ -1,0 +1,1 @@
+A web application to parse typical looking "jotted-down" times, dates, and etc. and put them into your Google Calendar. The goal is to have not have to go through a million clicks to add a few calender entries and instead write them down in a recognizable fashion.
